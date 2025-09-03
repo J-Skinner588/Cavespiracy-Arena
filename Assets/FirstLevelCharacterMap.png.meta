@@ -1,0 +1,1460 @@
+fileFormatVersion: 2
+guid: 80ac2ca9e10b2034194e2fe3c4c914cb
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 12
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 0
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Server
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_0
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cdfe615dc1701ad448baf5216e927645
+      internalID: 1813033346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_1
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 49420b727b9472f4088abc0d5871996e
+      internalID: -1039973714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_2
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d809d8f65fc55a140ae1bc63ece1aab4
+      internalID: 1863344722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_3
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3267229de8005c5409f942bdac2c2834
+      internalID: 1485074347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_4
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 491
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48dabdbd70af4fe47a1da63881fc9a40
+      internalID: -249966488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_5
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29d2b327f372d2c4b8f0715c947524cd
+      internalID: 1868532955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_6
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3278a1866f1132f4db49c2a28c90eaf4
+      internalID: 1205304840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_7
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 492
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b6d6dff1b75e4a43bb4653f586210f8
+      internalID: 715520995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_8
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 491
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954635cbc194cb543a8f7968f6b042d2
+      internalID: 1243838529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_9
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 482
+        width: 9
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94f50205c0c13af42945a9b18a301ccb
+      internalID: 1292480675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_10
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 492
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e14d8cff7dfa7a46a3381c54825b44d
+      internalID: 1466507224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_11
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 492
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 343aff77a1be1dc42a2021ff70633b4d
+      internalID: -235953608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_12
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 469
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7ad07d5b2f946f3439725a333e72a5b5
+      internalID: 219355597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_13
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 469
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f9144f4a434ee7845bc28fb9e452df78
+      internalID: 911421624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_14
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 469
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74b7f38c3d36fd24ab609f5454f9a07e
+      internalID: 1883151151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_15
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 469
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f7ab0f29143520439a3a30b9d2fc660
+      internalID: -842979059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_16
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 469
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cbdda1e72d4c3784c8e34b0e9159b76d
+      internalID: 601745627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_17
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 469
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 58c4ad034cb1f544e81666b269a6f834
+      internalID: 871696789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_18
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 469
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5016a32d82aa5f441a2fde555a11633d
+      internalID: 1800577729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_19
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 471
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f73e4676767f56d408a2e8347dd901bd
+      internalID: -270059293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_20
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 468
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 93a7bbbe4d820564f9a1fd9d8dde0f5f
+      internalID: -923709022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_21
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 422
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a77604cb2c95ee94ba8f75542915e3b0
+      internalID: 949855437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_22
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 422
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bb91f25080e4644e882511c116a462f
+      internalID: 1771298374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_23
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 422
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c6d87dc7c236f204d89ea4d6c1b7cc0e
+      internalID: 1134059109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_24
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 422
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: adfc0d7af4b228b4cbe882f62e71d9f6
+      internalID: 1885663651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_25
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 422
+        width: 12
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4f147a6f7a05db40806089328b136cf
+      internalID: 1597544798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_26
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 422
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b70ef131183bdf44bbc70f41783588a
+      internalID: 1700151932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_27
+      rect:
+        serializedVersion: 2
+        x: 91
+        y: 422
+        width: 12
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ae872c8275209254ab47ddfc2febb559
+      internalID: 704623613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_28
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 454
+        width: 18
+        height: 3
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0da8c292a8b778c4da96c36bd8ebfb25
+      internalID: -802870274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_29
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 422
+        width: 10
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 974da144323e7114eb750c9ca3fd8038
+      internalID: -1058244982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_30
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 424
+        width: 14
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5bd3636d196c3e74097b5d60de585b4f
+      internalID: 970316957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_31
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 335
+        width: 126
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6abed8eba30d2da4db1b1079f34f0d8c
+      internalID: -1166602982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_32
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 394
+        width: 4
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6f52cca1947054c48818a4f4deb1f75e
+      internalID: -1576511862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 333
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a802869e36e764547976f6e080a618d6
+      internalID: 116957882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_34
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 333
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3707a29a0e02d7b449b1641b6ddf6fc7
+      internalID: -555756411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_35
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 333
+        width: 26
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e0b4151cdd7ef6b4a94f032355986b0d
+      internalID: 793904164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_36
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 316
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2c9c6e5f1461d5941a0ea5775cd25afb
+      internalID: -1151711965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_37
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 315
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5584daa71848223428e7cfe5074c25c4
+      internalID: 724978458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_38
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 315
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48efb29f6d7e599469f2d1ef48a3ebb5
+      internalID: 974780664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_39
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 314
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b5df53a6965d8df4c831a60dabda4f37
+      internalID: 1992448880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_40
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 283
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3658f79a4b5c3d642b34ced447e8f234
+      internalID: 1033740949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_41
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 283
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8d91bbee46432b44193551750155af0e
+      internalID: 1098588617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_42
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 283
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 53c62ea2e62c2e84fbf8b05863adb45b
+      internalID: 1803376586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_43
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 284
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 43e9311e874e2b147b14a7725049a2ce
+      internalID: -747183526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_44
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 272
+        width: 40
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819f9248b14aa284ea2390cf22878d52
+      internalID: 1672722295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_45
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 252
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 07ca172153523ca43a0ab2941c7d98fa
+      internalID: -605079621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_46
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 251
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0892bcdd69e10494d9523fb82aee8542
+      internalID: 1096546181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_47
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 250
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f5abbbbea5b5044cbd4adf03b253ad0
+      internalID: 1083310352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_48
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 251
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 29b7ff90003aeaa46938a6f6bcc79df9
+      internalID: -1367838801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_49
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 217
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 031a0f3cf4f3bd4439a5ec6293e26d6e
+      internalID: 2129348249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_50
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 218
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d5687049d3638954e9e5b2baea12886e
+      internalID: 815330828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_51
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 218
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d404aef6be224d14dbf77561c576499a
+      internalID: -2023523801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_52
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 218
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9b80735c67bf1c14ba131337b0f997e3
+      internalID: -1998542681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_53
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 218
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 244509fa0d6c8934181919e90d01bf7a
+      internalID: 731194103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_54
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 176
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f4a69aaab922c684fb713e5301e13d45
+      internalID: 165094219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_55
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 174
+        width: 38
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5df5d1f38746d0040aba9b0c1cbe1363
+      internalID: 493993712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_56
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 169
+        width: 47
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0248a54899b24b24a95b5573ef3e4215
+      internalID: 1619044749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_57
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 21
+        width: 113
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 983fc85d3d138bf4da96a9747f99251d
+      internalID: -7784048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_58
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 3
+        width: 95
+        height: 153
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d35d81bc1d4b3c42895333255dd1944
+      internalID: 834028761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FirstLevelCharacterMap_59
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 25
+        width: 79
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 673940368f6b5624cb2d6a8999b0b4fe
+      internalID: 602170067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      FirstLevelCharacterMap_0: 1813033346
+      FirstLevelCharacterMap_1: -1039973714
+      FirstLevelCharacterMap_10: 1466507224
+      FirstLevelCharacterMap_11: -235953608
+      FirstLevelCharacterMap_12: 219355597
+      FirstLevelCharacterMap_13: 911421624
+      FirstLevelCharacterMap_14: 1883151151
+      FirstLevelCharacterMap_15: -842979059
+      FirstLevelCharacterMap_16: 601745627
+      FirstLevelCharacterMap_17: 871696789
+      FirstLevelCharacterMap_18: 1800577729
+      FirstLevelCharacterMap_19: -270059293
+      FirstLevelCharacterMap_2: 1863344722
+      FirstLevelCharacterMap_20: -923709022
+      FirstLevelCharacterMap_21: 949855437
+      FirstLevelCharacterMap_22: 1771298374
+      FirstLevelCharacterMap_23: 1134059109
+      FirstLevelCharacterMap_24: 1885663651
+      FirstLevelCharacterMap_25: 1597544798
+      FirstLevelCharacterMap_26: 1700151932
+      FirstLevelCharacterMap_27: 704623613
+      FirstLevelCharacterMap_28: -802870274
+      FirstLevelCharacterMap_29: -1058244982
+      FirstLevelCharacterMap_3: 1485074347
+      FirstLevelCharacterMap_30: 970316957
+      FirstLevelCharacterMap_31: -1166602982
+      FirstLevelCharacterMap_32: -1576511862
+      FirstLevelCharacterMap_33: 116957882
+      FirstLevelCharacterMap_34: -555756411
+      FirstLevelCharacterMap_35: 793904164
+      FirstLevelCharacterMap_36: -1151711965
+      FirstLevelCharacterMap_37: 724978458
+      FirstLevelCharacterMap_38: 974780664
+      FirstLevelCharacterMap_39: 1992448880
+      FirstLevelCharacterMap_4: -249966488
+      FirstLevelCharacterMap_40: 1033740949
+      FirstLevelCharacterMap_41: 1098588617
+      FirstLevelCharacterMap_42: 1803376586
+      FirstLevelCharacterMap_43: -747183526
+      FirstLevelCharacterMap_44: 1672722295
+      FirstLevelCharacterMap_45: -605079621
+      FirstLevelCharacterMap_46: 1096546181
+      FirstLevelCharacterMap_47: 1083310352
+      FirstLevelCharacterMap_48: -1367838801
+      FirstLevelCharacterMap_49: 2129348249
+      FirstLevelCharacterMap_5: 1868532955
+      FirstLevelCharacterMap_50: 815330828
+      FirstLevelCharacterMap_51: -2023523801
+      FirstLevelCharacterMap_52: -1998542681
+      FirstLevelCharacterMap_53: 731194103
+      FirstLevelCharacterMap_54: 165094219
+      FirstLevelCharacterMap_55: 493993712
+      FirstLevelCharacterMap_56: 1619044749
+      FirstLevelCharacterMap_57: -7784048
+      FirstLevelCharacterMap_58: 834028761
+      FirstLevelCharacterMap_59: 602170067
+      FirstLevelCharacterMap_6: 1205304840
+      FirstLevelCharacterMap_7: 715520995
+      FirstLevelCharacterMap_8: 1243838529
+      FirstLevelCharacterMap_9: 1292480675
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
